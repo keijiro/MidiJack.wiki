@@ -8,11 +8,15 @@ Fortunately, you can avoid the problem by switching to the built-in class driver
 
 1. (optional) Uninstall the KORG MIDI driver.
 2. Open Device Manager.
-![](http://i.imgur.com/hupeEPi.png)
 3. Select the target device and open Properties.
-
+  <BR>![screenshot](http://i.imgur.com/ZvzyV2l.png)
 4. Select "Update Driver...".
+  <BR>![screenshot](http://i.imgur.com/39dvyCR.png)
 5. Select "Browse my computer for driver software".
+  <BR>![screenshot](http://i.imgur.com/FYeeWUl.png)
 6. Select "Let me pick from a list of device drivers on my computer".
+  <BR>![screenshot](http://i.imgur.com/mXmBeni.png)
 7. Select "USB Audio Device" from the hardware list.
+  <BR>![screenshot](http://i.imgur.com/r13OJPg.png)
 8. That's it!
+  <BR>![screenshot](http://i.imgur.com/PydX8Ae.png)
