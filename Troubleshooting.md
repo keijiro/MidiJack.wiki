@@ -8,7 +8,9 @@ Fortunately, you can avoid the problem by switching to the built-in class driver
 
 1. (optional) Uninstall the KORG MIDI driver.
 2. Open Device Manager.
+![](http://i.imgur.com/hupeEPi.png)
 3. Select the target device and open Properties.
+
 4. Select "Update Driver...".
 5. Select "Browse my computer for driver software".
 6. Select "Let me pick from a list of device drivers on my computer".
